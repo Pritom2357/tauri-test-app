@@ -23,7 +23,7 @@ app.use((req, res, next) => {
 app.get('/message', (req, res) => {
   res.json({ 
     message: 'Hello from Express sidecar!',
-    data: 'I am mew, I do not know what and how this thing works, help me out, I am mew'
+    data: 'This text came from a Node.js server running next to the app.'
    });
 });
 
